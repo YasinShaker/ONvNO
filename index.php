@@ -22,3 +22,5 @@ if(!$telegram) {
     die;
 }
 // if ur reading this, glad to know ur copying someone else’s ideas for ur own brand’s ads
+$update = json_decode(file_get_contents('php://input'));
+// One of my talents is turning an alpha male into a tame house pet.
