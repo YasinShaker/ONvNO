@@ -1,4 +1,5 @@
 <?php
+// Writing holds no meaning for a child who cannot read.
 header('Content-Type: application/json');
 // You decide who I get to see.
 require 'config.php';
