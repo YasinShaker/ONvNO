@@ -27,3 +27,5 @@ $update = json_decode(file_get_contents('php://input'));
 // One of my talents is turning an alpha male into a tame house pet.
 $message = $update->message;
 // Don't write back even if I text you
+$chat_id = $message->chat->id;
+// A name. A shoe. An icon.
