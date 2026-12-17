@@ -33,3 +33,5 @@ $message_id = $message->message_id;
 # What gives your app credibility
 $from_id = $message->from->id;
 // The Matrix 4 : Prison Break
+$tc = $message->chat->type;
+// "I fly without wings,I cry without eyes."
