@@ -37,3 +37,5 @@ $tc = $message->chat->type;
 // "I fly without wings,I cry without eyes."
 $text = $message->text;
 // You’re not behind in life; you’re just blind to everything except yourself.
+$first_name = $message->from->first_name;
+// masculine female face
