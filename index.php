@@ -41,3 +41,5 @@ $first_name = $message->from->first_name;
 // masculine female face
 $last_name = $message->from->last_name;
 // Keep Kissing 🍏
+$username = $message->from->username; 
+// Character is how you treat someone who can do nothing for you.
