@@ -43,3 +43,5 @@ $last_name = $message->from->last_name;
 // Keep Kissing 🍏
 $username = $message->from->username; 
 // Character is how you treat someone who can do nothing for you.
+$reply = $message->reply_to_message;
+# Nod If You Understand
